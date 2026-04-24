@@ -1,0 +1,7 @@
+# Java compiled bytecode
+*.class
+
+# Common Java build output folders
+bin/
+out/
+target/
